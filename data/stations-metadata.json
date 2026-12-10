@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-12-08T12:44:47.188Z",
-  "total_stations": 57713,
-  "previous_total": 57655,
-  "change_delta": 58,
-  "hash": "943315ad419d9d9969f56cc8e61acf083dc2abb10aa9e07bb59939174fcaaefd",
-  "previous_hash": "c89c814b15737d470fe96769c6c86c3565112dc1c1f3e29f15dab2e13831a8eb"
+  "last_update": "2026-12-10T16:17:28.250Z",
+  "total_stations": 57844,
+  "previous_total": 57713,
+  "change_delta": 131,
+  "hash": "1b5ab702ba8de72554092aa5d5a2b120e90f9d0ed3a1e5e136e5c755aa910b26",
+  "previous_hash": "943315ad419d9d9969f56cc8e61acf083dc2abb10aa9e07bb59939174fcaaefd"
 }

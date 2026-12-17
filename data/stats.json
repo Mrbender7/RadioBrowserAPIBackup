@@ -1,6 +1,6 @@
 {
-  "total": 58356,
-  "last_update": "2026-12-16T13:06:29.724Z",
+  "total": 58711,
+  "last_update": "2026-12-17T07:59:42.407Z",
   "countries": 230,
   "codecs": [
     "MP3",
@@ -11,5 +11,5 @@
     "AAC+,H.264",
     "MP4"
   ],
-  "avg_bitrate": 188
+  "avg_bitrate": 187
 }
